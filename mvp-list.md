@@ -23,3 +23,5 @@
 ### Bonus: Likes
 * Logged in users can like videos and comments (polymorphic).
 * The like count is displayed for videos and comments.
+### Bonus: Subscriptions
+### Bonus: Video analytics
