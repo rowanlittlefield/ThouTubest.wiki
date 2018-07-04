@@ -45,3 +45,27 @@
 
 ![VideoShowDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideoShowDiagram.png)
 
+*VideoFormContainer & VideoForm
+(insert video form container info)
+(insert wireframe)
+
+## Search
+*SearchIndexContainer & SearchIndex
+  * Route: /#/
+  * State: ui
+  * components
+    * SearchIndexItem
+    * State: none (will be made with separate ajax)
+(located in navbar)
+
+## Users
+* UsersShow
+  * Route: /#/Users/:userId
+  * State: videos, user
+  * components:
+    * VideosList
+       * State: videos, users
+    * VideoListItem
+      * State: videos[:id], users[:id]
+    
+![UsersShow](https://github.com/rowanlittlefield/aA_class_work/blob/master/UsersShowDiagram.png)
