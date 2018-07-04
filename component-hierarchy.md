@@ -30,3 +30,18 @@
 
 ![VideosIndexDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideosIndexDiagram.png)
 
+*VideoShowContainer & VideoShow
+  * Route: /#videos/:videoId
+  * State: videos[:id], users[:id]
+  * Components: 
+    * VideoList
+      * State: videos, users
+    * VideoListItem
+      * State: videos[:id], users[:id]
+    * CommentsList:
+      * State: comments, users
+    * CommentListItem:
+      * State: comments[:id], users[:id]
+
+
+
