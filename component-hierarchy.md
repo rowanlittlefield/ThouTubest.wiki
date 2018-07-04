@@ -43,5 +43,5 @@
     * CommentListItem:
       * State: comments[:id], users[:id]
 
-
+![VideoShowDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideoShowDiagram.png)
 
