@@ -52,11 +52,12 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
 |likable_id|integer| not null, indexed, foreign key (polymorphic on comments, videos)|
-|likable_type|string|not null, indexed|
+|likable_type|string|not null, indexed, must be included in `['comment', 'video']`|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * `user_id` references users
 * `likeable_id` references comments or videos (polymorphic)
+* likable_type must be either `'comment'` or `'video'`
 * index on `[:video_id, :user_id], unique: true`
 * index on `[:likable_type, :likable_id]`
 
