@@ -18,4 +18,8 @@
 * `PATCH /api/videos/` -edits a video
 * `DELETE /api/videos/:id` -removes a video
 
- 
+ `comments`
+* `GET /api/comments` -returns relevant comments filtered by data and params (for fetching additional comments for a video)
+* `POST /api/comments` -creates a comment
+* `PATCH /api/comments` -edits a comment
+* `DELETE /api/comments/:id` -removes a comment
