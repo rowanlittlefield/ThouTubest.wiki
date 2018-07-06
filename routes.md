@@ -2,7 +2,20 @@
 ## HTML
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
+
 `session`
 * `POST /api/session` -log in
 * `DELETE /api/session` -log out
-`videos
+
+`users`
+* `GET /api/users` -returns the user information of displayed comments, displayed video thumbnails and for the user search feature
+* `POST /api/users` -sign up
+
+`videos`
+* `GET /api/videos` -returns collection of videos for search for thumbnails (filtered by `data`/`params`)
+* `GET /api/videos/:id` - returns video with prefetched `comments` (bonus: and `likes`/`dislikes`)
+* `POST /api/videos/` -creates a video'
+* `PATCH /api/videos/` -edits a video
+* `DELETE /api/videos/:id` -removes a video
+
+ 
