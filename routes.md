@@ -23,3 +23,10 @@
 * `POST /api/comments` -creates a comment
 * `PATCH /api/comments` -edits a comment
 * `DELETE /api/comments/:id` -removes a comment
+
+Bonus: `likes`
+* `POST /api/likes` -like a video or comment (determined by incoming `data`/`params`)
+* `DELETE /api/likes` -unlike a video or comment
+
+Bonus: `dislikes`
+* (Same as `likes`) 
