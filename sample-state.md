@@ -3,6 +3,16 @@
 {
    entities: {
        videos: {
+          1: {
+             id: 1, 
+             title: "Shoebill documentary",
+             description: "A documentary about the shoebill stork.",
+             video_url: "http://cool_vids_storage.com/123",
+             thumbnail_url: "http:/cool_thumbnail_storage.com/244"
+             uploader_id: 23,
+             views: 301
+             comment_ids: [1, 2]
+          },
           2: {
              id: 2,
              title: "Shark Week Highlights",
@@ -49,15 +59,7 @@
        },
    },
    ui: {
-       currentVideo: {
-         id: 1, 
-         title: "Shoebill documentary",
-         description: "A documentary about the shoebill stork.",
-         video_url: "http://cool_vids_storage.com/123",
-         uploader_id: 23,
-         views: 301
-         comment_ids: [1, 2]
-       },
+       currentVideoId: 1,
        errors: {
          login: ["Invalid credentials"]
          commentForm: ["Comment cannot be blank"]  
