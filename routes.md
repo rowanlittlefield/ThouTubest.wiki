@@ -36,8 +36,8 @@ Bonus: `dislikes`
 * `/#/` -splash/'video index' page
 * `/#/login` 
 * `/#/signup`
-* `/#/watch?v=:videoId -video show
-* `/#/videos/:videoId/edit -update a video
+* `/#/watch?v=:videoId` -video show
+* `/#/videos/:videoId/edit` -update a video
 * `/#/channel/:userId` -View user channel
 * `/#/channel/:userId?view_as=subscriber` -user profile as shown to profile creator.  
 * `/#/results?search_query={search text}` -video/channel (user) search results page
