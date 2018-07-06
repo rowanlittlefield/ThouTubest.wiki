@@ -21,7 +21,7 @@
 |title|string|not null|
 |description|text|not null|
 |video_url|string|not null|
-|thumbnail_url|strin|not null|
+|thumbnail_url|string|not null|
 |views|integer|default 0|
 |uploader_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
