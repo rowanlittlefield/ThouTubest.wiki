@@ -40,4 +40,4 @@ Bonus: `dislikes`
 * `/#/videos/:videoId/edit -update a video
 * `/#/channel/:userId` -View user channel
 * `/#/channel/:userId?view_as=subscriber` -user profile as shown to profile creator.  
-* `/#/results?search_query={search text} -video/channel (user) search results page
+* `/#/results?search_query={search text}` -video/channel (user) search results page
