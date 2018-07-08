@@ -17,13 +17,15 @@
              id: 2,
              title: "Shark Week Highlights",
              thumbnail_url: "http:/cool_thumbnail_storage.com/234",
-             user_id: 5
+             user_id: 5,
+             length: 502
           },
           3: {
              id: 3,
              title: "More Shark Week Highlights",
              thumbnail_url: "http:/cool_thumbnail_storage.com/345",
-             user_id: 2
+             user_id: 2,
+             length: 236
           },
        },
        comments: {
