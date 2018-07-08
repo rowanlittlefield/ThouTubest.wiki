@@ -1,11 +1,11 @@
 # **Component Hierarchy with Wireframes**
 ## Functional Component Hierarchy
-* Root 
-  * App
-    * NavBar
-    * Main Page 
+* `Root` 
+  * `App`
+    * `NavBar`
+    * `Main Page` 
 ## NavBar
-* NavBar
+* `NavBar`
   * SessionButtonsContainer & SessionButtons
     * State: session
   * SearchBarContainer and SearchBar
