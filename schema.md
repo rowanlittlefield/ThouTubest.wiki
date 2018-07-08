@@ -53,6 +53,7 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
+|`video_id`|integer|not null, indexed, foreign key|
 |`likable_id`|integer| not null, indexed, foreign key (polymorphic on comments, videos)|
 |`likable_type`|string|not null, indexed, must be included in `['comment', 'video']`|
 |`created_at`|datetime|not null|
