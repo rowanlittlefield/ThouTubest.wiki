@@ -15,9 +15,9 @@
       * State: `isHidden`
 
 ## Session 
-* SessionFormContainer & SessionForm
-  * Route /#/login and /#/signup
-  * State: errors.login
+* `SessionFormContainer` & `SessionForm`
+  * Route `/#/login` and `/#/signup`
+  * State: `errors.login`
 
 ![SessionDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/SessionDiagram.png)
 
