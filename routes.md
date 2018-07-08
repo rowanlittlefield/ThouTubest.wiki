@@ -39,4 +39,4 @@
 * `/#/videos/:videoId` -video show
 * `/#/videos/:videoId/edit` -update a video
 * `/#/channel/:userId` -View user channel. 
-* `/#/results?search_query={search text}` -video/channel (user) search results page
+* `/#/results/{search text}` -video/channel (user) search results page
