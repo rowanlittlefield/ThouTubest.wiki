@@ -24,6 +24,7 @@
 |`video_url`|string|not null|
 |`thumbnail_url`|string|not null|
 |`views`|integer|default 0|
+|`length`|integer|allow null|
 |`uploader_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
