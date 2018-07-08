@@ -38,6 +38,5 @@
 * `/#/signup`
 * `/#/videos/:videoId` -video show
 * `/#/videos/:videoId/edit` -update a video
-* `/#/channel/:userId` -View user channel
-* `/#/channel/:userId?view_as=subscriber` -user profile as shown to profile creator.  
+* `/#/channel/:userId` -View user channel. 
 * `/#/results?search_query={search text}` -video/channel (user) search results page
