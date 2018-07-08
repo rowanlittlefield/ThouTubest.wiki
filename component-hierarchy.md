@@ -6,12 +6,13 @@
     * `Main Page` 
 ## NavBar
 * `NavBar`
-  * SessionButtonsContainer & SessionButtons
-    * State: session
-  * SearchBarContainer and SearchBar
-    * State: input
-  * HamburgerButtonMenuContainer and HamburgerButton
-    * State: isHidden
+  * Components
+    * `SessionButtonsContainer` & `SessionButtons`
+      * State: `session`
+    * `SearchBarContainer` and `SearchBar`
+      * State: `input`
+    * `HamburgerButtonMenuContainer` and `HamburgerButton`
+      * State: `isHidden`
 
 ## Session 
 * SessionFormContainer & SessionForm
