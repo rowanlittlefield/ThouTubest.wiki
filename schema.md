@@ -43,7 +43,7 @@
 |`updated_at`|datetime|not null|
 * `user_id` references `users`
 * `video_id` references `videos`
-* `parent_comment_id` references comments
+* `parent_comment_id` references `comments`
 * index on `user_id`
 * index on `video_id`
 * index on `parent_comment_id` (can be null)
