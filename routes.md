@@ -3,32 +3,32 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 
-`session`
+### `session`
 * `POST /api/session` -log in
 * `DELETE /api/session` -log out
 
-`users`
+### `users`
 * `GET /api/users` -returns the user information of displayed comments, displayed video thumbnails and for the user search feature
 * `POST /api/users` -sign up
 
-`videos`
+### `videos`
 * `GET /api/videos` -returns collection of videos for search for thumbnails (filtered by `data`/`params`)
 * `GET /api/videos/:id` - returns video with prefetched `comments` (bonus: and `likes`/`dislikes`)
 * `POST /api/videos/` -creates a video
 * `PATCH /api/videos/` -edits a video
 * `DELETE /api/videos/:id` -removes a video
 
- `comments`
+### `comments`
 * `GET /api/comments` -returns relevant comments filtered by data and params (for fetching additional comments for a video)
 * `POST /api/comments` -creates a comment
 * `PATCH /api/comments` -edits a comment
 * `DELETE /api/comments/:id` -removes a comment
 
-Bonus: `likes`
+### Bonus: `likes`
 * `POST /api/likes` -like a video or comment (determined by incoming `data`/`params`)
 * `DELETE /api/likes` -unlike a video or comment
 
-Bonus: `dislikes`
+### Bonus: `dislikes`
 * (Same as `likes`) 
 ---------------------------
 
