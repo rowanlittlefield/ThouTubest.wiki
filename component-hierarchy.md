@@ -53,22 +53,22 @@
 ![VideoFormContainer](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideoFormContainer.png)
 
 ## Search
-*SearchIndexContainer & SearchIndex
-  * Route: /#/
-  * State: ui
+* `SearchIndexContainer` & `SearchIndex`
+  * Route: `/#/`
+  * State: `ui`
   * components
-    * SearchIndexItem
+    * `SearchIndexItem`
     * State: none (will be made with separate ajax)
 (located in navbar)
 
 ## Users
 * UsersShow
-  * Route: /#/Users/:userId
-  * State: videos, user
+  * Route: `/#/Users/:userId`
+  * State: `videos`, `user`
   * components:
-    * VideosList
-       * State: videos, users
-    * VideoListItem
-      * State: videos[:id], users[:id]
+    * `VideosList`
+       * State: `videos`, `users`
+    * `VideoListItem`
+      * State: `videos[:id]`, `users[:id]`
     
 ![UsersShow](https://github.com/rowanlittlefield/aA_class_work/blob/master/UsersShowDiagram.png)
