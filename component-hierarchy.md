@@ -22,16 +22,16 @@
 ![SessionDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/SessionDiagram.png)
 
 ## Videos
-* VideosIndexContainer & VideosIndex
-  * Route: /#/ (root)
-  * State: videos, users
+* `VideosIndexContainer` & `VideosIndex`
+  * Route: `/#/`
+  * State: `videos`, `users`
   * Components:
-    *VideoIndexItem
-      * State: videos[:id], users[:id]
+    * `VideoIndexItem`
+      * State: `videos[:id]`, `users[:id]`
 
 ![VideosIndexDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideosIndexDiagram.png)
 
-*VideoShowContainer & VideoShow
+* `VideoShowContainer` & `VideoShow`
   * Route: /#videos/:videoId
   * State: videos[:id], users[:id]
   * Components: 
