@@ -65,6 +65,10 @@
   * Route: `/#/results?search_query={search_text}`
   * State: `videos`, `users`
   * components
+    * `VideoList`
+      * `videos`, `users`
+    *`VideoListItem`
+      * `videos[:id]`, `users[:id]`
 
 ![SearchResultsDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/SearchQueryResultsDiagram.png)
 
