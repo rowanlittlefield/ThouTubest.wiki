@@ -16,14 +16,12 @@
 
 ## Session 
 * `SessionFormContainer` & `SessionForm`
-  * Route `/#/login` and `/#/signup`
   * State: `errors.login`
 
 ![SessionDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/SessionDiagram.png)
 
 ## Videos
 * `VideosIndexContainer` & `VideosIndex`
-  * Route: `/#/`
   * State: `videos`, `users`
   * Components:
     * `VideoIndexItem`
@@ -32,7 +30,6 @@
 ![VideosIndexDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideosIndexDiagram.png)
 
 * `VideoShowContainer` & `VideoShow`
-  * Route: `/#/videos/:videoId`
   * State: `videos[:id]`, `users[:id]`
   * Components: 
     * `VideoList`
@@ -47,14 +44,12 @@
 ![VideoShowDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideoShowDiagram.png)
 
 * `VideoFormContainer` & `VideoForm`
-   * Route: `/#/videos/new`
    * State: `errors.videoForm`
 
 ![VideoFormContainer](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideoFormContainer.png)
 
 ## Search
 * `SearchIndexContainer` & `SearchIndex`
-  * Route: `/#/`
   * State: `ui`
   * components
     * `SearchIndexItem`
@@ -62,7 +57,6 @@
 (located in navbar)
 
 * SearchResults
-  * Route: `/#/results?search_query={search_text}`
   * State: `videos`, `users`
   * components
     * `VideoList`
@@ -74,7 +68,6 @@
 
 ## Users
 * UsersShow
-  * Route: `/#/Users/:userId`
   * State: `videos`, `user`
   * components:
     * `VideosList`
