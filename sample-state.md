@@ -47,16 +47,19 @@
              id: 23,
              username: "CoolAnimalVids"
              image_url: "http://cool_image_storage.com/456",
+             videoIds: [1, 4, 96]
           },
           5: {
              id: 5,
              username: "Timothy"
              image_url: "http://cool_image_storage.com/46",
+             videoIds: [2]
           },
           2: {
              id: 2,
              username: "Seymour"
              image_url: "http://cool_image_storage.com/45",
+             videoIds: [3]
           },
        },
    },
