@@ -46,7 +46,7 @@
 
 ![VideoShowDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/VideoShowDiagram.png)
 
-*VideoFormContainer & VideoForm
+* `VideoFormContainer` & `VideoForm`
   * VideoFormContainer & VideoForm
     * Route: /#/videos/new
     * State: errors.videoForm
