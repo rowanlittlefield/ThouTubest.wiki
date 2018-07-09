@@ -61,6 +61,13 @@
     * State: none (will be made with separate ajax)
 (located in navbar)
 
+* SearchResults
+  * Route: `/#/results?search_query={search_text}`
+  * State: `videos`, `users`
+  * components
+
+![SearchResultsDiagram](https://github.com/rowanlittlefield/aA_class_work/blob/master/SearchQueryResultsDiagram.png)
+
 ## Users
 * UsersShow
   * Route: `/#/Users/:userId`
